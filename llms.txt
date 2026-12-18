@@ -1,0 +1,10 @@
+# Проекты Ozimnadius
+
+> Открытые локальные приложения и инструменты для Windows (MIT) от Ozimnadius. Основной проект: yt-to-rutube - бесплатная программа для автоматического переноса видео, плейлистов и сериалов с YouTube на RUTUBE.
+
+## Основной проект
+
+- [yt-to-rutube - официальная страница](https://ozimnadius.github.io/yt-to-rutube/): бесплатное локальное Windows-приложение для переноса видео, плейлистов и многосерийных сериалов с YouTube на канал RUTUBE по расписанию, с русской озвучкой, режимом «Сериал» и облачной синхронизацией через Яндекс Диск.
+- [yt-to-rutube - подробное описание для LLM](https://ozimnadius.github.io/yt-to-rutube/llms.txt): полная структурированная справка по возможностям, отличиям от встроенного переноса RUTUBE, установке и FAQ.
+- [Репозиторий yt-to-rutube на GitHub](https://github.com/Ozimnadius/yt-to-rutube): исходный код (Python), документация и трекер задач.
+- [Скачать последний релиз для Windows (.exe / .zip)](https://github.com/Ozimnadius/yt-to-rutube/releases/latest): официальные сборки с контрольными суммами SHA256SUMS.txt.
