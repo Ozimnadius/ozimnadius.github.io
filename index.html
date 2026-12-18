@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Проекты Ozimnadius - yt-to-rutube и open-source инструменты</title>
+  <meta name="description" content="Открытые проекты Ozimnadius: yt-to-rutube - бесплатная программа для Windows по автоматическому переносу видео, плейлистов и сериалов с YouTube на RUTUBE.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ozimnadius.github.io/">
+  <meta name="yandex-verification" content="6263ad19c796599f">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: oklch(0.978 0.005 256);
+      --card: oklch(0.994 0.003 256);
+      --ink: oklch(0.195 0.018 258);
+      --muted: oklch(0.455 0.016 258);
+      --line: oklch(0.885 0.012 258);
+      --accent: oklch(0.495 0.195 262);
+      --accent-ink: oklch(0.985 0.004 262);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: oklch(0.156 0.014 258);
+        --card: oklch(0.198 0.016 258);
+        --ink: oklch(0.942 0.008 256);
+        --muted: oklch(0.735 0.014 256);
+        --line: oklch(0.285 0.018 258);
+        --accent: oklch(0.635 0.17 262);
+        --accent-ink: oklch(0.135 0.015 262);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI Variable", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      padding: 48px 20px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+      letter-spacing: -0.025em;
+    }
+    p {
+      margin: 0 0 24px;
+      color: var(--muted);
+    }
+    .project {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 26px;
+    }
+    .project h2 {
+      margin: 0 0 10px;
+      font-size: 1.35rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 7px;
+      font-weight: 600;
+      text-decoration: none;
+      background: var(--accent);
+      color: var(--accent-ink);
+    }
+    a.btn-alt {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Проекты Ozimnadius</h1>
+    <p>Открытые инструменты и приложения для Windows с исходным кодом на GitHub.</p>
+
+    <section class="project" aria-labelledby="proj-yt">
+      <h2 id="proj-yt">yt-to-rutube - перенос видео, плейлистов и сериалов с YouTube на RUTUBE</h2>
+      <p>Бесплатное локальное приложение для Windows 10/11 с открытым исходным кодом (MIT): скачивание до 1080p с оригинальной русской озвучкой, прямая загрузка в Студию RUTUBE по TUS 1.0.0, режим «Сериал», расписание публикаций и синхронизация между ПК через Яндекс Диск.</p>
+      <div class="actions">
+        <a class="btn" href="https://ozimnadius.github.io/yt-to-rutube/">Открыть страницу yt-to-rutube</a>
+        <a class="btn btn-alt" href="https://github.com/Ozimnadius/yt-to-rutube">Репозиторий на GitHub</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
